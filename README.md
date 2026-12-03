@@ -48,7 +48,7 @@ I build web apps with React and Next.js, mobile apps with React Native, and the 
 
 **Languages:** TypeScript, JavaScript, Python<br>
 **Backend:** Node.js, Express, MongoDB, Redis, PostgreSQL, REST, WebSockets<br>
-**Frontend:** React, Next.js, Tailwind CSS<br>
+**Frontend:** React, Next.js, Tailwind CSS<br> 
 **Mobile:** React Native, Expo<br>
 **Infra:** AWS (EC2, S3), Docker, GitHub Actions, Vercel, Netlify<br>
 **AI and agentic workflows:** Claude Code, OpenAI Codex / ChatGPT, Google Antigravity, OpenCode
